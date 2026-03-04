@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 def home():
-    return {"message": "Hello from ARGUS App with OpenProject"}
+    return {"message": "Hello from ARGUS App with OpenProject ticket"}
 
 @app.get("/health")
 def health():
