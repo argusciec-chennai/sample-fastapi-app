@@ -110,6 +110,7 @@ def add_user(user: User):
     logger.info(f"Adding user {user.name}")
 
     users_db.append(user.dict())
+    logger.info(f"Creating EC2 Instances")
 
     return {
         "message": "User added successfully",
